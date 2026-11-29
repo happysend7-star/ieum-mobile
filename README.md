@@ -1,6 +1,6 @@
 # 이음오피스 모바일 (웹앱)
 
-휴대폰에서 한글(.hwp·.hwpx), 마크다운(.md), PPT(.pptx, 옛 .ppt는 자동 변환), PDF(보기)를 열고 고치는 설치형 웹앱입니다.
+휴대폰에서 한글(.hwp·.hwpx), 마크다운(.md), 엑셀(.xlsx), PPT(.pptx, 옛 .ppt는 자동 변환), PDF(보기)를 열고 고치는 설치형 웹앱입니다.
 원본: 이음오피스(https://github.com/pblsketch/ieumoffice, Apache-2.0)의 모바일 화면을 웹에서 돌아가도록 고친 판입니다. 저작권·라이선스 고지는 LICENSE.txt, NOTICE.txt에 있습니다.
 
 ## GitHub Pages에 올리기
